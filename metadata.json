@@ -1,0 +1,6 @@
+{
+  "name": "Qazaq Taxi",
+  "description": "A feature-rich taxi application with interfaces for passengers and drivers, featuring real-time booking, map visualization, document upload, and multilingual support in Kazakh and Russian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
